@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "7BH57z2OqG0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\student\\Desktop\\ATM\\ATM_PROJECT\\ATM_PROJECT\\ATM_PROJECT.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\student\\.nuget\\packages\\spectre.console\\0.57.2\\spectre.console.0.57.2.nupkg.sha512",
+    "C:\\Users\\student\\.nuget\\packages\\spectre.console.ansi\\0.57.2\\spectre.console.ansi.0.57.2.nupkg.sha512",
+    "C:\\Users\\student\\.nuget\\packages\\spectre.console.cli\\0.57.2\\spectre.console.cli.0.57.2.nupkg.sha512"
+  ],
+  "logs": []
+}
